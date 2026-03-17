@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --primary: #4f46e5;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --border: #e2e8f0;
+  --muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  margin: 0;
+  color: var(--text);
+}
+
+#content{
+    margin: 3rem;
+}
+
+.container {
+  max-width: 720px;
+  margin: 50px auto;
+  padding: 0 15px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.1);
+}
+
+/* ITEMS */
+.item {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* BOTONES */
+button {
+  width: 50%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover{
+    background-color: #6b6b6b;
+    transition: 1s;
+    color:#ffffff
+}
+
+.primary {
+  background: var(--primary);
+  color: white;
+}
+
+.primary:hover {
+  opacity: 0.9;
+}
+
+.secondary {
+  background: #eef2ff;
+  color: var(--primary);
+}
+
+.secondary:hover {
+  background: #e0e7ff;
+}
+
+/* TOTAL */
+.total-box {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  text-align: right;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* HEADER SECTION */
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.header-row input {
+  flex: 1;
+}
+
+/* SEPARADORES */
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* DETALLE PRO */
+.card:hover {
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+
+#Table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.elem{
+    width: 30vw;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Generador de Cotizaciones</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div id="content">
+
+        <h1>Generador de Cotizaciones</h1>
+
+        <p style="text-align:center; color:#64748b;">
+            Crea cotizaciones profesionales en segundos
+        </p>
+        <div class="header-row">
+            <input id="cliente" placeholder="Cliente">
+            <input id="proyecto" placeholder="Proyecto">
+        </div>
+        <div id="Table">
+            <div class="elem">
+
+                <h3>Servicios</h3>
+
+                <div id="items"></div>
+
+                <button onclick="agregarItem()">+ Agregar servicio</button>
+
+            </div>
+
+            <div class="elem">
+
+                <h3>Total: $<span id="total">0</span></h3>
+
+                <button onclick="generarPDF()">Generar PDF</button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="./script/script.js"></script>
+
+</body>
+
+</html>
